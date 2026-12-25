@@ -1,0 +1,122 @@
+中山大学深圳校区 · 自由漫游
+非商业展示。人物、时间、灯光和环境布置为模拟。学校与素材作者未参与制作或背书。各素材按各自许可使用。
+校园基础模型及道路，经局部改造和几何简化  https://github.com/quanfeifan/sysu-shenzhen-3d 
+人物及步行动作，经烘焙、重定时与重排  https://github.com/microsoft/Microsoft-Rocketbox
+花箱、蕨类和座椅等 CC0 素材  https://polyhaven.com/license
+实时渲染库  https://threejs.org
+本轻量版已排除 W28 车辆组与相应贴图。
+
+MIT License
+Copyright (c) 2020 Microsoft
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+The MIT License
+
+Copyright (c) 2026 SYSU Shenzhen 3D contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+The MIT License
+
+Copyright © 2010-2025 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+fflate 0.8.2 • MIT License
+Copyright (c) 2023 Arjun Barrett
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+
+
+V38 校园地形与灯光复核
+校区管委会的交通说明 https://shenzhen.sysu.edu.cn/382
+设计访谈及夜景方向 https://pub-zhtb.hizh.cn/s/202306/19/AP648fc086e4b041bcf34b3d95.html
+规划与设计说明 https://m.thepaper.cn/newsDetail_forward_29555326
+道路和灯光均为示意复原，灯位、道路坡度和建筑高度未经实地测量，无导航用途。
+
+
+
+V56 · 车辆与交通
+### 2025 Xiaomi SU7 Ultra　·　W27_SU7
+
+Ddiaz Design (https://sketchfab.com/ddiaz-design)
+
+[原模型](https://sketchfab.com/3d-models/2025-xiaomi-su7-ultra-5fd4113db0a846a4884f575de60b298e)　[取得的文件](https://github.com/jiaxiantao/3d-car-viewing/blob/faedd29de4fd5a746dafb623211d844d0434f10e/public/models/market/2025_xiaomi_su7_ultra.glb)　[CC-BY-NC-SA-4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+
+Ddiaz Design 的公开资料描述原模型基于车辆制造商的三维资料，并致谢 GameModels Community Discord Server。已对照文件元数据和作者页许可，无法另行核实制造商到作者之间的授权。本项目的相关改编车模按同一 CC BY-NC-SA 4.0 许可保留署名，仅用于非商业用途。
+
+### 2025 Xiaomi YU7　·　W27_YU7
+
+Ddiaz Design (https://sketchfab.com/ddiaz-design)
+
+[原模型](https://sketchfab.com/3d-models/2025-xiaomi-yu7-3b8daf98bbe54e1389e6bb107575105f)　[取得的文件](https://github.com/jiaxiantao/3d-car-viewing/blob/faedd29de4fd5a746dafb623211d844d0434f10e/public/models/market/2025_xiaomi_yu7.glb)　[CC-BY-NC-SA-4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+
+Ddiaz Design 的公开资料描述原模型基于车辆制造商的三维资料，并致谢 GameModels Community Discord Server。已对照文件元数据和作者页许可，无法另行核实制造商到作者之间的授权。本项目的相关改编车模按同一 CC BY-NC-SA 4.0 许可保留署名，仅用于非商业用途。
+
+原车辆模型改编自影片的 Walk27 资产。对车身和内饰进行分级减面、坐标压缩、材质转换及轮组拆分，增加转向和驾驶动画。两款改编车模按 CC BY-NC-SA 4.0 提供。车辆及人物位置为模拟，行驶策略仅用于虚拟校园。

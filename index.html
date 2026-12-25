@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#132923"><title>风过相山 · 中山大学深圳校区三维漫游</title>
+<meta name="description" content="从相山广场出发，转动视角、看影片，或在三维校园里自由行走。非官方校园重建作品。">
+<link rel="icon" href="mark.svg"><link rel="stylesheet" href="tour.css"></head>
+<body>
+<div id="back"></div><canvas id="view" aria-label="校园三维全景，拖动旋转视角，滚轮缩放"></canvas>
+<video id="movie" playsinline preload="none" aria-label="风过相山校园影片"></video>
+<div id="vignette"></div><div id="pins"></div>
+<div id="loading" role="status">正在进入校园</div><div id="note" role="status"></div>
+<header class="ui"><div class="brand"><img src="mark.svg" width="48" height="42" alt=""><div><b>中山大学深圳校区</b><span>风过相山　/　校园漫游</span></div></div>
+<nav class="glass" aria-label="浏览模式"><button id="pano" class="selected" data-i="sphere">高清全景</button><button id="playfilm" data-i="movie">影片</button><a id="free" href="./lite/index.html#s23" data-i="foot">自由行走</a></nav>
+<div class="tools"><button class="circle glass" id="share" aria-label="分享此视角" title="分享此视角" data-i="share"></button><button class="circle glass" id="help" aria-label="操作说明" title="操作说明" data-i="help"></button><button class="circle glass" id="full" aria-label="全屏" title="切换全屏" data-i="full"></button></div></header>
+<button class="circle glass" data-i="hide" id="hide" title="隐藏界面 (H)" aria-label="隐藏或显示界面"></button>
+<footer class="ui">
+<div class="dock">
+<div class="place" aria-live="polite"><div class="tag"><span id="zone"></span><span id="num"></span></div><h1 id="name"></h1></div>
+<div class="control"><button id="map" class="glass pill" data-i="map">校园地图</button><button id="prev" class="circle glass" title="上一处" aria-label="上一处" data-i="prev"></button><button id="auto" class="circle glass" title="自动漫游" aria-label="自动漫游" data-i="play"></button><button id="next" class="circle glass" title="下一处" aria-label="下一处" data-i="next"></button><button id="sound" class="circle glass" aria-label="声音" data-i="sound"></button><button id="fold" class="circle glass" title="展开或收起地点" aria-label="展开或收起地点" data-i="down"></button></div>
+</div>
+<div id="timeline"><output id="current">0:00</output><input type="range" min="0" max="121" value="0" step="0.05" id="seek" aria-label="影片进度"><output id="end">2:01</output></div>
+<div id="rail" aria-label="浏览地点"></div></footer>
+<dialog id="guide"><button class="circle close" aria-label="关闭" data-i="close"></button>
+<h2>校园漫游指南</h2>
+<h3>高清全景</h3><p>拖动画面环视一周，滚轮或双指缩放。点画面中的标记、下方缩略图或地图切换地点。播放键会自动游览 43 处全景。</p>
+<h3>影片</h3><p>从当前地点开始播放《风过相山》。拖动进度条可从头观看，随时切回这一幕的全景。</p>
+<h3>自由行走</h3><p>在同一校园的轻量三维模型里步行或飞行。键盘用 WASD 移动，手机按住左侧前进，拖动右侧转向。画面细节和光影与离线渲染有差异。</p>
+<p class="dim">左右方向键切换地点，空格播放或暂停，H 收起界面。分享按钮可复制当前视角的链接。</p>
+<hr><p class="dim">非官方三维重建，供非商业交流。建筑和人物为模型演绎，不能用于实地导航。<a href="credits.txt" target="_blank" rel="noopener">素材与许可</a></p></dialog>
+<dialog id="atlas"><button class="circle close" aria-label="关闭" data-i="close"></button><h2>校园地图</h2><div class="atlasbody"><div class="plot"><svg id="plan" viewBox="-1240 -850 2480 2000" role="group" aria-label="三维模型机位分布"></svg><p id="where"></p><span>模型示意 · 点选机位</span></div><div class="directory"><input type="search" id="search" placeholder="搜索建筑或片区" aria-label="搜索地点"><div id="list"></div></div></div></dialog>
+<dialog id="link"><button class="circle close" aria-label="关闭" data-i="close"></button><h2>分享这个视角</h2><input id="url" aria-label="分享链接" readonly><button class="pill" id="copy">复制链接</button></dialog>
+<script src="tour.js"></script>
+</body></html>
