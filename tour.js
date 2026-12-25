@@ -83,7 +83,7 @@ function tick(now){
 const defFov=s=>innerWidth<innerHeight?72:s.pos[2]>65?43:54;
 function syncRail(s){
  let active=rail.children[s.id-1];$('zone').textContent=s.group;$('num').textContent=n2(s.id)+' / '+stops.length;
- $('name').textContent=s.name;$('free').href='./lite/index.html?v=64#s'+s.id;
+ $('name').textContent=s.name;$('free').href='./lite/index.html?v=64.1#s'+s.id;
  document.title=s.name+' · 风过相山 · 中山大学深圳校区';
  document.querySelectorAll('.on').forEach(t=>t.classList.remove('on'));document.querySelectorAll('[data-stop="'+s.id+'"]').forEach(t=>t.classList.add('on'));
  rail.scrollTo({left:active.offsetLeft-rail.offsetLeft-rail.clientWidth/2+active.offsetWidth/2,behavior:ready||film?'smooth':'instant'});
