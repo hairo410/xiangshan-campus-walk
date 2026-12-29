@@ -84,7 +84,7 @@ function tick(now){
 const defFov=s=>innerWidth<innerHeight?72:s.pos[2]>65?43:54;
 function syncRail(s){
  let active=rail.children[s.id-1];$('zone').textContent=s.group;$('num').textContent=n2(s.id)+' / '+stops.length;
- $('name').textContent=s.name;$('free').href='./lite/index.html?v=75#s'+s.id;
+ $('name').textContent=s.name;$('free').href='./lite/index.html?v=80#s'+s.id;
  document.title=s.name+' · 风过相山 · 中山大学深圳校区';
  document.querySelectorAll('.on').forEach(t=>t.classList.remove('on'));document.querySelectorAll('[data-stop="'+s.id+'"]').forEach(t=>t.classList.add('on'));
  rail.scrollTo({left:active.offsetLeft-rail.offsetLeft-rail.clientWidth/2+active.offsetWidth/2,behavior:ready||film?'smooth':'instant'});
@@ -156,6 +156,7 @@ $('hide').onclick=()=>{body.classList.toggle('clean');dirty=true};
 $('fold').onclick=()=>{body.classList.toggle('fold');dirty=true;if(!body.classList.contains('fold'))syncRail(here)};
 $('full').onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen()}catch{body.classList.toggle('clean');dirty=true;note('此浏览器不支持全屏，已切换界面显示')}};
 function popup(el){stopAuto();if(film)movie.pause();el.showModal()}
+$('event75').onclick=()=>popup($('games80'));
 $('help').onclick=()=>popup($('guide'));
 $('map').onclick=()=>{
  $('search').value='';directory('');popup($('atlas'));
