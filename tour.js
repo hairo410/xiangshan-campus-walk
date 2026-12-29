@@ -3,6 +3,7 @@ const $=s=>document.getElementById(s), body=document.body, view=$('view'), movie
 const icons={
 sphere:'M2 12a10 10 0 1 0 20 0a10 10 0 1 0-20 0M2 12c0 5 20 5 20 0M2 12c0-5 20-5 20 0M12 2c-6 1-6 19 0 20 6-1 6-19 0-20',
 movie:'M3 5h18v14H3zM3 9h18M7 5l3 4m3-4 3 4M10 12v4l4-2z',
+flag75:'M4 21V3h15l-3 5 3 5H4M9 3v10M14 3v10M4 8h12',
 foot:'M12 5a1.7 1.7 0 1 0 .1-3.4A1.7 1.7 0 0 0 12 5M5 13l2-4 5-2 3 4 4 1M12 7l-2 7-5 7M10 14l5 2 2 6',
 share:'M12 15V2m-4 4 4-4 4 4M7 9H4v12h16V9h-3',help:'M2 12a10 10 0 1 0 20 0a10 10 0 1 0-20 0M9 9c.1-4 6-4 6 0 0 2.4-3 2-3 5m0 3v.1',
 full:'M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6',hide:'M2 12s3-7 10-7 10 7 10 7-3 7-10 7S2 12 2 12m7 0a3 3 0 1 0 6 0a3 3 0 1 0-6 0',
@@ -83,7 +84,7 @@ function tick(now){
 const defFov=s=>innerWidth<innerHeight?72:s.pos[2]>65?43:54;
 function syncRail(s){
  let active=rail.children[s.id-1];$('zone').textContent=s.group;$('num').textContent=n2(s.id)+' / '+stops.length;
- $('name').textContent=s.name;$('free').href='./lite/index.html?v=74#s'+s.id;
+ $('name').textContent=s.name;$('free').href='./lite/index.html?v=75#s'+s.id;
  document.title=s.name+' · 风过相山 · 中山大学深圳校区';
  document.querySelectorAll('.on').forEach(t=>t.classList.remove('on'));document.querySelectorAll('[data-stop="'+s.id+'"]').forEach(t=>t.classList.add('on'));
  rail.scrollTo({left:active.offsetLeft-rail.offsetLeft-rail.clientWidth/2+active.offsetWidth/2,behavior:ready||film?'smooth':'instant'});
